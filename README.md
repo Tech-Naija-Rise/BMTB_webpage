@@ -1,38 +1,73 @@
-# Thought Book
+# Thought Book — Private Offline Notes for Windows 11
 
-**Your thoughts are yours. Keep them that way.**
+**A quiet place to write. Your notes stay on your computer.**
 
-Thought Book is a private, offline-first notes app for Windows 11. It gives you a focused place for personal notes and ideas, with password protection and local encryption.
+[Visit the Thought Book website](https://tech-naija-rise.github.io/BMTB_webpage/) · [Download for Windows](https://github.com/Tech-Naija-Rise/BMTB/releases/latest) · [Explore the application source](https://github.com/Tech-Naija-Rise/thought_book)
 
-## Get Thought Book
+Thought Book is a private, offline-first note-taking app for Windows 11. It gives you a focused place to write personal notes, ideas, and reflections without needing an online notes account.
 
-- **[Download the latest Windows release](https://github.com/Tech-Naija-Rise/BMTB/releases/latest)**
-- [Explore the application source code](https://github.com/Tech-Naija-Rise/thought_book)
-- [View the website source](https://github.com/Tech-Naija-Rise/BMTB_webpage)
+## Why use Thought Book?
 
-## What it offers
+- **Works offline:** write without depending on an internet connection or hosted notes service.
+- **Local storage:** notes are stored locally by the desktop application.
+- **Password protection:** access to the app is protected by a password.
+- **Local encryption:** the current release uses a cryptography library to protect note data at rest.
+- **Automatic saving and auto-lock:** useful features for everyday note-taking.
+- **Focused desktop app:** made for writing without unnecessary distractions.
 
-- **Offline-first:** write without relying on an online notes service.
-- **Local storage:** your notes are stored on your computer.
-- **Password protection and encryption:** designed to add a layer of protection to your private notes.
-- **Automatic saving and auto-lock:** useful everyday protections and convenience features.
-- **A focused desktop experience:** made for capturing thoughts without unnecessary noise.
+Thought Book is for people who want a simple Windows notes app and prefer to keep their personal notes on their own computer.
 
-## Important before installing
+## Download
 
-The current release targets **Windows 11**. Please read the [latest release notes](https://github.com/Tech-Naija-Rise/BMTB/releases/latest) before installing.
+Get the latest Windows installer from the official GitHub release:
 
-- There is currently no migration system from older versions. Installing a newer version may overwrite the existing database, and old notes may not be readable. **Back up your notes and keep your old version if you need access to existing data.**
-- There is no password recovery system. If you lose your password, encrypted notes may be unrecoverable. Set a password hint and keep your password safe.
+**[Download Thought Book](https://github.com/Tech-Naija-Rise/BMTB/releases/latest)**
+
+The current release targets **Windows 11**. Check the release notes before installing.
+
+## Important: read before installing
+
+- **Back up existing notes first.** There is currently no migration system from older versions. Installing a newer version may overwrite the existing database, and old notes may not be readable. Keep your old version if you still need access to its data.
+- **There is no password recovery.** If you lose your password, encrypted notes may be unrecoverable. Set a password hint during setup and keep your password safe.
+- Keep your own backups. Local storage does not replace a backup.
+
+## Frequently asked questions
+
+### Does Thought Book work without internet?
+
+Yes. Thought Book is designed as an offline-first desktop app. You need internet access to visit the website and download the installer, but writing notes does not depend on an online notes service.
+
+### Where are my notes stored?
+
+The app stores notes locally on your computer rather than in an online notes account.
+
+### Are my notes uploaded to the cloud?
+
+Thought Book does not require a hosted notes account or cloud sync to use the app. Notes are stored in local app storage.
+
+### What happens if I forget my password?
+
+The current release does not have password recovery. If you lose your password, encrypted notes may be unrecoverable.
+
+### Can I move notes from an older version?
+
+Do not assume that older notes will migrate. The current release has no migration system. Back up your data and keep your old version before installing.
+
+### Which operating system is supported?
+
+The current release is intended for Windows 11. Check the latest release notes for current requirements.
+
+## Project links
+
+| Resource | Link |
+| --- | --- |
+| Product website | https://tech-naija-rise.github.io/BMTB_webpage/ |
+| Windows downloads | https://github.com/Tech-Naija-Rise/BMTB/releases |
+| Application source code | https://github.com/Tech-Naija-Rise/thought_book |
+| Website source code | https://github.com/Tech-Naija-Rise/BMTB_webpage |
 
 ## About this repository
 
-This repository contains the static website used to introduce Thought Book and direct visitors to the Windows installer. It is separate from the desktop application's source code.
-
-## Share the project
-
-If Thought Book sounds useful, try it and share the release link with someone who values private, offline note-taking:
-
-**https://github.com/Tech-Naija-Rise/BMTB/releases/latest**
+This repository contains the static website for Thought Book. The Windows desktop application is maintained separately in the [application source repository](https://github.com/Tech-Naija-Rise/thought_book).
 
 Built by [Tech-Naija-Rise](https://github.com/Tech-Naija-Rise).
