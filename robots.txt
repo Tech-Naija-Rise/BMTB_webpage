@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tech-naija-rise.github.io/BMTB_webpage/sitemap.xml
