@@ -2,7 +2,7 @@
 
 **A quiet place to write. Your notes stay on your computer.**
 
-[Visit the Thought Book website](https://tech-naija-rise.github.io/BMTB_webpage/) · [Download for Windows](https://github.com/Tech-Naija-Rise/BMTB/releases/latest) · [Explore the application source](https://github.com/Tech-Naija-Rise/thought_book)
+[Visit the Thought Book website](https://tech-naija-rise.github.io/BMTB_webpage/) · [Read the story behind BMTB](https://tech-naija-rise.github.io/BMTB_webpage/story.html) · [Download for Windows](https://github.com/Tech-Naija-Rise/BMTB/releases/latest) · [Explore the application source](https://github.com/Tech-Naija-Rise/thought_book)
 
 Thought Book is a private, offline-first note-taking app for Windows 11. It gives you a focused place to write personal notes, ideas, and reflections without needing an online notes account.
 
